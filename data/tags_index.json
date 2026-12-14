@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-14T00:36:53Z",
+  "updated": "2026-12-14T01:03:44Z",
   "total_tagged": 29677,
   "distinct_tags": 45,
   "tags": [
     {
       "tag": "美国",
-      "count": 9657,
+      "count": 9656,
       "dim": "region"
     },
     {
       "tag": "答疑",
-      "count": 9423,
+      "count": 9422,
       "dim": "ctype"
     },
     {
@@ -30,7 +30,7 @@
     },
     {
       "tag": "宏观",
-      "count": 7042,
+      "count": 7041,
       "dim": "perspective"
     },
     {
@@ -40,12 +40,12 @@
     },
     {
       "tag": "中国",
-      "count": 5502,
+      "count": 5503,
       "dim": "region"
     },
     {
       "tag": "微观",
-      "count": 5212,
+      "count": 5213,
       "dim": "perspective"
     },
     {
@@ -60,7 +60,7 @@
     },
     {
       "tag": "个股分析",
-      "count": 3712,
+      "count": 3713,
       "dim": "ctype"
     },
     {
