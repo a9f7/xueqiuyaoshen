@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-15T02:29:28Z",
-  "total_tagged": 29677,
+  "updated": "2026-12-15T06:21:33Z",
+  "total_tagged": 29692,
   "distinct_tags": 45,
   "tags": [
     {
       "tag": "美国",
-      "count": 9656,
+      "count": 9657,
       "dim": "region"
     },
     {
       "tag": "答疑",
-      "count": 9422,
+      "count": 9423,
       "dim": "ctype"
     },
     {
       "tag": "行情点评",
-      "count": 8606,
+      "count": 8607,
       "dim": "ctype"
     },
     {
       "tag": "科技",
-      "count": 8552,
+      "count": 8564,
       "dim": "industry"
     },
     {
       "tag": "股票",
-      "count": 7267,
+      "count": 7274,
       "dim": "asset"
     },
     {
       "tag": "宏观",
-      "count": 7041,
+      "count": 7049,
       "dim": "perspective"
     },
     {
       "tag": "看多",
-      "count": 5821,
+      "count": 5827,
       "dim": "stance"
     },
     {
       "tag": "中国",
-      "count": 5503,
+      "count": 5505,
       "dim": "region"
     },
     {
       "tag": "微观",
-      "count": 5213,
+      "count": 5214,
       "dim": "perspective"
     },
     {
@@ -55,22 +55,22 @@
     },
     {
       "tag": "消费",
-      "count": 3985,
+      "count": 3986,
       "dim": "industry"
     },
     {
       "tag": "个股分析",
-      "count": 3713,
+      "count": 3714,
       "dim": "ctype"
     },
     {
       "tag": "金融",
-      "count": 3313,
+      "count": 3314,
       "dim": "industry"
     },
     {
       "tag": "看空",
-      "count": 3137,
+      "count": 3143,
       "dim": "stance"
     },
     {
@@ -80,7 +80,7 @@
     },
     {
       "tag": "复盘",
-      "count": 2280,
+      "count": 2281,
       "dim": "stance"
     },
     {
@@ -90,7 +90,7 @@
     },
     {
       "tag": "数据",
-      "count": 1615,
+      "count": 1616,
       "dim": "ctype"
     },
     {
@@ -120,23 +120,23 @@
     },
     {
       "tag": "商品",
-      "count": 931,
+      "count": 932,
       "dim": "asset"
     },
     {
       "tag": "黄金有色",
-      "count": 833,
+      "count": 834,
       "dim": "industry"
+    },
+    {
+      "tag": "外汇",
+      "count": 829,
+      "dim": "asset"
     },
     {
       "tag": "传媒游戏",
       "count": 828,
       "dim": "industry"
-    },
-    {
-      "tag": "外汇",
-      "count": 824,
-      "dim": "asset"
     },
     {
       "tag": "能源",
@@ -150,7 +150,7 @@
     },
     {
       "tag": "全球",
-      "count": 508,
+      "count": 516,
       "dim": "region"
     },
     {
@@ -175,7 +175,7 @@
     },
     {
       "tag": "汽车",
-      "count": 288,
+      "count": 289,
       "dim": "industry"
     },
     {
