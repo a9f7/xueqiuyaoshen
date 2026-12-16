@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T02:31:01Z",
-  "total_tagged": 29694,
+  "updated": "2026-12-16T06:21:48Z",
+  "total_tagged": 29695,
   "distinct_tags": 45,
   "tags": [
     {
@@ -20,27 +20,27 @@
     },
     {
       "tag": "科技",
-      "count": 8564,
+      "count": 8565,
       "dim": "industry"
     },
     {
       "tag": "股票",
-      "count": 7274,
+      "count": 7275,
       "dim": "asset"
     },
     {
       "tag": "宏观",
-      "count": 7050,
+      "count": 7051,
       "dim": "perspective"
     },
     {
       "tag": "看多",
-      "count": 5828,
+      "count": 5829,
       "dim": "stance"
     },
     {
       "tag": "中国",
-      "count": 5505,
+      "count": 5506,
       "dim": "region"
     },
     {
