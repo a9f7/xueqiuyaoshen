@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T00:38:00Z",
-  "total_tagged": 29692,
+  "updated": "2026-12-16T02:31:01Z",
+  "total_tagged": 29694,
   "distinct_tags": 45,
   "tags": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "tag": "行情点评",
-      "count": 8607,
+      "count": 8608,
       "dim": "ctype"
     },
     {
@@ -30,12 +30,12 @@
     },
     {
       "tag": "宏观",
-      "count": 7049,
+      "count": 7050,
       "dim": "perspective"
     },
     {
       "tag": "看多",
-      "count": 5827,
+      "count": 5828,
       "dim": "stance"
     },
     {
@@ -55,12 +55,12 @@
     },
     {
       "tag": "消费",
-      "count": 3986,
+      "count": 3987,
       "dim": "industry"
     },
     {
       "tag": "个股分析",
-      "count": 3714,
+      "count": 3715,
       "dim": "ctype"
     },
     {
@@ -75,7 +75,7 @@
     },
     {
       "tag": "中观",
-      "count": 3059,
+      "count": 3060,
       "dim": "perspective"
     },
     {
@@ -150,7 +150,7 @@
     },
     {
       "tag": "全球",
-      "count": 516,
+      "count": 517,
       "dim": "region"
     },
     {
