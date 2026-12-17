@@ -17603,5 +17603,224 @@
    "active_count": 24,
    "fetched_at": 1797430982939
   }
+ },
+ {
+  "ts": 1797523269583,
+  "date": "2026-12-18",
+  "time": "00:01",
+  "factors": {
+   "brent": null,
+   "wti": null,
+   "gold": null,
+   "dxy": null,
+   "hsi": null,
+   "n225": null,
+   "us10y": null,
+   "us30y": null,
+   "southbound": null
+  },
+  "meta": {
+   "brent": {
+    "zh": "布伦特原油",
+    "unit": "美元/桶",
+    "prev": null,
+    "chg": null
+   },
+   "wti": {
+    "zh": "WTI原油",
+    "unit": "美元/桶",
+    "prev": null,
+    "chg": null
+   },
+   "gold": {
+    "zh": "黄金",
+    "unit": "美元/盎司",
+    "prev": null,
+    "chg": null
+   },
+   "dxy": {
+    "zh": "美元指数",
+    "unit": "",
+    "prev": null,
+    "chg": null
+   },
+   "hsi": {
+    "zh": "恒生指数",
+    "unit": "点",
+    "prev": null,
+    "chg": null
+   },
+   "n225": {
+    "zh": "日经225",
+    "unit": "点",
+    "prev": null,
+    "chg": null
+   },
+   "us10y": {
+    "zh": "美债10年",
+    "unit": "%",
+    "prev": null,
+    "chg": null
+   },
+   "us30y": {
+    "zh": "美债30年",
+    "unit": "%",
+    "prev": null,
+    "chg": null
+   },
+   "southbound": {
+    "zh": "南向净买入",
+    "unit": "亿港元",
+    "prev": null,
+    "chg": null
+   }
+  },
+  "holdings": {
+   "assets": 1480571.2,
+   "principal": 902972.01,
+   "cash": 386507.66,
+   "market_value": 1094063.54,
+   "float_amount": -184129.94,
+   "float_rate": -0.1441,
+   "accum_amount": 577598.85,
+   "accum_rate": 0.4801,
+   "day_float_amount": 8702.76,
+   "day_float_rate": 0.0059,
+   "segments": [
+    {
+     "name": "A股",
+     "count": 90,
+     "mv": 125204.0,
+     "day_float": 2918.0,
+     "float": -2639.66
+    },
+    {
+     "name": "港股",
+     "count": 169,
+     "mv": 562409.0,
+     "day_float": -546.5,
+     "float": -162462.11
+    },
+    {
+     "name": "美股",
+     "count": 81,
+     "mv": 72675.29,
+     "day_float": 932.41,
+     "float": -6322.55
+    }
+   ],
+   "top": [
+    {
+     "name": "中国海洋石油",
+     "market": "港股",
+     "value": 192240.0,
+     "weight": 25.29,
+     "profit": -27242.1,
+     "profit_rate": -0.1241,
+     "day_profit": 360.0
+    },
+    {
+     "name": "中国神华",
+     "market": "港股",
+     "value": 164000.0,
+     "weight": 21.57,
+     "profit": -12926.8,
+     "profit_rate": -0.0731,
+     "day_profit": -1680.0
+    },
+    {
+     "name": "中国宏桥",
+     "market": "港股",
+     "value": 111800.0,
+     "weight": 14.7,
+     "profit": -100364.55,
+     "profit_rate": -0.4731,
+     "day_profit": 715.0
+    },
+    {
+     "name": "会稽山",
+     "market": "A股",
+     "value": 69356.0,
+     "weight": 9.12,
+     "profit": 7358.12,
+     "profit_rate": 0.1187,
+     "day_profit": 2268.0
+    },
+    {
+     "name": "神火股份",
+     "market": "A股",
+     "value": 55848.0,
+     "weight": 7.35,
+     "profit": -9997.78,
+     "profit_rate": -0.1518,
+     "day_profit": 650.0
+    },
+    {
+     "name": "汇丰控股",
+     "market": "港股",
+     "value": 46880.0,
+     "weight": 6.17,
+     "profit": -18465.28,
+     "profit_rate": -0.2826,
+     "day_profit": -600.0
+    },
+    {
+     "name": "中芯国际",
+     "market": "港股",
+     "value": 25050.0,
+     "weight": 3.29,
+     "profit": -9609.6,
+     "profit_rate": -0.2773,
+     "day_profit": 60.0
+    },
+    {
+     "name": "南方日经225",
+     "market": "港股",
+     "value": 22439.0,
+     "weight": 2.95,
+     "profit": 6146.22,
+     "profit_rate": 0.3772,
+     "day_profit": 598.5
+    },
+    {
+     "name": "拼多多",
+     "market": "美股",
+     "value": 12979.5,
+     "weight": 1.71,
+     "profit": -1366.5,
+     "profit_rate": -0.0953,
+     "day_profit": -138.0
+    },
+    {
+     "name": "美国生科ETF-SPDR",
+     "market": "美股",
+     "value": 10172.5,
+     "weight": 1.34,
+     "profit": 348.35,
+     "profit_rate": 0.0355,
+     "day_profit": 96.85
+    },
+    {
+     "name": "美光科技",
+     "market": "美股",
+     "value": 8017.9,
+     "weight": 1.05,
+     "profit": -1767.88,
+     "profit_rate": -0.1807,
+     "day_profit": 585.3
+    },
+    {
+     "name": "纳斯达克100指数ETF",
+     "market": "美股",
+     "value": 7028.34,
+     "weight": 0.92,
+     "profit": -22.05,
+     "profit_rate": -0.0031,
+     "day_profit": 136.51
+    }
+   ],
+   "active_count": 25,
+   "fetched_at": 1797517372297
+  }
  }
 ]
