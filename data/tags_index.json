@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T06:21:20Z",
-  "total_tagged": 29696,
+  "updated": "2026-12-17T10:21:21Z",
+  "total_tagged": 29697,
   "distinct_tags": 45,
   "tags": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "tag": "行情点评",
-      "count": 8608,
+      "count": 8609,
       "dim": "ctype"
     },
     {
