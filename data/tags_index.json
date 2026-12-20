@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-20T06:21:38Z",
-  "total_tagged": 29706,
+  "updated": "2026-12-20T10:22:10Z",
+  "total_tagged": 29707,
   "distinct_tags": 45,
   "tags": [
     {
       "tag": "美国",
-      "count": 9661,
+      "count": 9662,
       "dim": "region"
     },
     {
@@ -15,7 +15,7 @@
     },
     {
       "tag": "行情点评",
-      "count": 8610,
+      "count": 8611,
       "dim": "ctype"
     },
     {
@@ -30,12 +30,12 @@
     },
     {
       "tag": "宏观",
-      "count": 7056,
+      "count": 7057,
       "dim": "perspective"
     },
     {
       "tag": "看多",
-      "count": 5835,
+      "count": 5836,
       "dim": "stance"
     },
     {
@@ -65,7 +65,7 @@
     },
     {
       "tag": "金融",
-      "count": 3319,
+      "count": 3320,
       "dim": "industry"
     },
     {
