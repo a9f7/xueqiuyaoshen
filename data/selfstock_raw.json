@@ -1,6 +1,6 @@
 {
   "user_id": 2292705444,
-  "fetched_at": 1797727013041,
+  "fetched_at": 1797813436167,
   "total": 129,
   "items": [
     {
@@ -1072,7 +1072,7 @@
     },
     {
       "symbol": "SLB",
-      "name": "SLB",
+      "name": "SLB LMTD ORD",
       "marketplace": "US",
       "exchange": "NYSE",
       "watched": 1732812511960,
