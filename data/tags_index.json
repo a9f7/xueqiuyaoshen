@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-22T02:30:28Z",
-  "total_tagged": 29707,
+  "updated": "2026-12-22T06:21:13Z",
+  "total_tagged": 29713,
   "distinct_tags": 45,
   "tags": [
     {
       "tag": "美国",
-      "count": 9662,
+      "count": 9663,
       "dim": "region"
     },
     {
       "tag": "答疑",
-      "count": 9425,
+      "count": 9427,
       "dim": "ctype"
     },
     {
       "tag": "行情点评",
-      "count": 8611,
+      "count": 8612,
       "dim": "ctype"
     },
     {
       "tag": "科技",
-      "count": 8568,
+      "count": 8569,
       "dim": "industry"
     },
     {
       "tag": "股票",
-      "count": 7275,
+      "count": 7276,
       "dim": "asset"
     },
     {
       "tag": "宏观",
-      "count": 7057,
+      "count": 7058,
       "dim": "perspective"
     },
     {
       "tag": "看多",
-      "count": 5836,
+      "count": 5837,
       "dim": "stance"
     },
     {
       "tag": "中国",
-      "count": 5508,
+      "count": 5510,
       "dim": "region"
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "tag": "医药",
-      "count": 4994,
+      "count": 4996,
       "dim": "industry"
     },
     {
@@ -65,7 +65,7 @@
     },
     {
       "tag": "金融",
-      "count": 3320,
+      "count": 3323,
       "dim": "industry"
     },
     {
@@ -80,12 +80,12 @@
     },
     {
       "tag": "复盘",
-      "count": 2283,
+      "count": 2284,
       "dim": "stance"
     },
     {
       "tag": "其他",
-      "count": 2131,
+      "count": 2132,
       "dim": "other"
     },
     {
@@ -155,12 +155,12 @@
     },
     {
       "tag": "风险提示",
-      "count": 503,
+      "count": 506,
       "dim": "stance"
     },
     {
       "tag": "债券",
-      "count": 456,
+      "count": 457,
       "dim": "asset"
     },
     {
