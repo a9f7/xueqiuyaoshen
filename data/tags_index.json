@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T10:22:16Z",
-  "total_tagged": 29718,
+  "updated": "2026-12-22T14:21:51Z",
+  "total_tagged": 29724,
   "distinct_tags": 45,
   "tags": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "tag": "答疑",
-      "count": 9428,
+      "count": 9432,
       "dim": "ctype"
     },
     {
@@ -20,7 +20,7 @@
     },
     {
       "tag": "科技",
-      "count": 8570,
+      "count": 8574,
       "dim": "industry"
     },
     {
@@ -30,7 +30,7 @@
     },
     {
       "tag": "宏观",
-      "count": 7062,
+      "count": 7068,
       "dim": "perspective"
     },
     {
@@ -40,7 +40,7 @@
     },
     {
       "tag": "中国",
-      "count": 5514,
+      "count": 5520,
       "dim": "region"
     },
     {
@@ -65,7 +65,7 @@
     },
     {
       "tag": "金融",
-      "count": 3324,
+      "count": 3330,
       "dim": "industry"
     },
     {
@@ -80,7 +80,7 @@
     },
     {
       "tag": "复盘",
-      "count": 2284,
+      "count": 2285,
       "dim": "stance"
     },
     {
@@ -160,7 +160,7 @@
     },
     {
       "tag": "债券",
-      "count": 460,
+      "count": 461,
       "dim": "asset"
     },
     {
