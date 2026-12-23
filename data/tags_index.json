@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-23T06:21:18Z",
-  "total_tagged": 29740,
+  "updated": "2026-12-23T10:21:24Z",
+  "total_tagged": 29743,
   "distinct_tags": 45,
   "tags": [
     {
       "tag": "美国",
-      "count": 9669,
+      "count": 9672,
       "dim": "region"
     },
     {
@@ -15,27 +15,27 @@
     },
     {
       "tag": "行情点评",
-      "count": 8618,
+      "count": 8619,
       "dim": "ctype"
     },
     {
       "tag": "科技",
-      "count": 8581,
+      "count": 8583,
       "dim": "industry"
     },
     {
       "tag": "股票",
-      "count": 7280,
+      "count": 7282,
       "dim": "asset"
     },
     {
       "tag": "宏观",
-      "count": 7076,
+      "count": 7078,
       "dim": "perspective"
     },
     {
       "tag": "看多",
-      "count": 5844,
+      "count": 5845,
       "dim": "stance"
     },
     {
@@ -90,17 +90,17 @@
     },
     {
       "tag": "数据",
-      "count": 1617,
+      "count": 1618,
       "dim": "ctype"
     },
     {
       "tag": "随笔",
-      "count": 1497,
+      "count": 1498,
       "dim": "ctype"
     },
     {
       "tag": "互联网",
-      "count": 1392,
+      "count": 1393,
       "dim": "industry"
     },
     {
@@ -170,7 +170,7 @@
     },
     {
       "tag": "ETF",
-      "count": 374,
+      "count": 375,
       "dim": "asset"
     },
     {
