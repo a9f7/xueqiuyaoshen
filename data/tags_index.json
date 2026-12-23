@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-23T02:30:03Z",
-  "total_tagged": 29724,
+  "updated": "2026-12-23T06:21:18Z",
+  "total_tagged": 29740,
   "distinct_tags": 45,
   "tags": [
     {
       "tag": "美国",
-      "count": 9664,
+      "count": 9669,
       "dim": "region"
     },
     {
       "tag": "答疑",
-      "count": 9432,
+      "count": 9437,
       "dim": "ctype"
     },
     {
       "tag": "行情点评",
-      "count": 8612,
+      "count": 8618,
       "dim": "ctype"
     },
     {
       "tag": "科技",
-      "count": 8574,
+      "count": 8581,
       "dim": "industry"
     },
     {
       "tag": "股票",
-      "count": 7276,
+      "count": 7280,
       "dim": "asset"
     },
     {
       "tag": "宏观",
-      "count": 7068,
+      "count": 7076,
       "dim": "perspective"
     },
     {
       "tag": "看多",
-      "count": 5842,
+      "count": 5844,
       "dim": "stance"
     },
     {
       "tag": "中国",
-      "count": 5520,
+      "count": 5523,
       "dim": "region"
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "tag": "医药",
-      "count": 4997,
+      "count": 4998,
       "dim": "industry"
     },
     {
@@ -60,27 +60,27 @@
     },
     {
       "tag": "个股分析",
-      "count": 3717,
+      "count": 3719,
       "dim": "ctype"
     },
     {
       "tag": "金融",
-      "count": 3330,
+      "count": 3332,
       "dim": "industry"
     },
     {
       "tag": "看空",
-      "count": 3144,
+      "count": 3145,
       "dim": "stance"
     },
     {
       "tag": "中观",
-      "count": 3060,
+      "count": 3061,
       "dim": "perspective"
     },
     {
       "tag": "复盘",
-      "count": 2285,
+      "count": 2286,
       "dim": "stance"
     },
     {
@@ -90,7 +90,7 @@
     },
     {
       "tag": "数据",
-      "count": 1616,
+      "count": 1617,
       "dim": "ctype"
     },
     {
@@ -120,12 +120,12 @@
     },
     {
       "tag": "商品",
-      "count": 932,
+      "count": 937,
       "dim": "asset"
     },
     {
       "tag": "黄金有色",
-      "count": 834,
+      "count": 838,
       "dim": "industry"
     },
     {
@@ -135,7 +135,7 @@
     },
     {
       "tag": "传媒游戏",
-      "count": 828,
+      "count": 829,
       "dim": "industry"
     },
     {
@@ -150,7 +150,7 @@
     },
     {
       "tag": "全球",
-      "count": 517,
+      "count": 520,
       "dim": "region"
     },
     {
@@ -160,7 +160,7 @@
     },
     {
       "tag": "债券",
-      "count": 461,
+      "count": 462,
       "dim": "asset"
     },
     {
@@ -170,7 +170,7 @@
     },
     {
       "tag": "ETF",
-      "count": 371,
+      "count": 374,
       "dim": "asset"
     },
     {
