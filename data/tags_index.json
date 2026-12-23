@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T10:21:24Z",
-  "total_tagged": 29743,
+  "updated": "2026-12-23T14:21:35Z",
+  "total_tagged": 29744,
   "distinct_tags": 45,
   "tags": [
     {
@@ -25,12 +25,12 @@
     },
     {
       "tag": "股票",
-      "count": 7282,
+      "count": 7283,
       "dim": "asset"
     },
     {
       "tag": "宏观",
-      "count": 7078,
+      "count": 7079,
       "dim": "perspective"
     },
     {
@@ -40,7 +40,7 @@
     },
     {
       "tag": "中国",
-      "count": 5523,
+      "count": 5524,
       "dim": "region"
     },
     {
@@ -80,7 +80,7 @@
     },
     {
       "tag": "复盘",
-      "count": 2286,
+      "count": 2287,
       "dim": "stance"
     },
     {
@@ -140,7 +140,7 @@
     },
     {
       "tag": "能源",
-      "count": 796,
+      "count": 797,
       "dim": "industry"
     },
     {
