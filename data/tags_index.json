@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T06:22:17Z",
-  "total_tagged": 29748,
+  "updated": "2026-12-24T10:22:42Z",
+  "total_tagged": 29749,
   "distinct_tags": 45,
   "tags": [
     {
@@ -10,12 +10,12 @@
     },
     {
       "tag": "答疑",
-      "count": 9438,
+      "count": 9439,
       "dim": "ctype"
     },
     {
       "tag": "行情点评",
-      "count": 8621,
+      "count": 8622,
       "dim": "ctype"
     },
     {
@@ -70,7 +70,7 @@
     },
     {
       "tag": "看空",
-      "count": 3144,
+      "count": 3145,
       "dim": "stance"
     },
     {
@@ -95,7 +95,7 @@
     },
     {
       "tag": "随笔",
-      "count": 1498,
+      "count": 1499,
       "dim": "ctype"
     },
     {
@@ -170,7 +170,7 @@
     },
     {
       "tag": "ETF",
-      "count": 376,
+      "count": 377,
       "dim": "asset"
     },
     {
