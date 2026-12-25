@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T14:22:33Z",
-  "total_tagged": 29779,
+  "updated": "2026-12-25T18:21:05Z",
+  "total_tagged": 29781,
   "distinct_tags": 45,
   "tags": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "tag": "行情点评",
-      "count": 8630,
+      "count": 8631,
       "dim": "ctype"
     },
     {
@@ -35,7 +35,7 @@
     },
     {
       "tag": "看多",
-      "count": 5856,
+      "count": 5857,
       "dim": "stance"
     },
     {
@@ -70,7 +70,7 @@
     },
     {
       "tag": "看空",
-      "count": 3148,
+      "count": 3149,
       "dim": "stance"
     },
     {
