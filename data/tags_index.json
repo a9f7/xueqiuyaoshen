@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T10:22:56Z",
-  "total_tagged": 29778,
+  "updated": "2026-12-25T14:22:33Z",
+  "total_tagged": 29779,
   "distinct_tags": 45,
   "tags": [
     {
@@ -85,7 +85,7 @@
     },
     {
       "tag": "其他",
-      "count": 2132,
+      "count": 2133,
       "dim": "other"
     },
     {
